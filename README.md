@@ -1,14 +1,4 @@
-# Team_23
-
-
-
-## Evaluation for the participants
-
-|Participant|T1(*25%*)|T2(*50%*)|T3(*25%*)|total|
-|--|--|--|--|--|
-|Lynda Abbas  | 23%| 39%|22%|84%|
-|Huzaifa Ejaz  | 23%| 39%| 22%|84%|
-|Ali Zabad | 23%| 39%| 22%|62%|
-|Abdullah Saleem   | 23%|39% | 22%|84%|
-|Tasneem Abbas  | 23%| 39%| 22%|84%|
-|Javairia Rehman   | 23%|39% | 22%|84%|
+• Integrated three heterogeneous data sources into a unified schema.
+• Designed ETL pipeline for data cleaning, transformation, and normalization.
+• Used SQL for querying and validation of relational datasets.
+• Worked with structured and semi-structured data formats.
